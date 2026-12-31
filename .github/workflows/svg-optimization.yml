@@ -52,7 +52,7 @@ jobs:
       contents: write # commit optimized SVGs back to the branch
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
         with:
           egress-policy: audit
           disable-telemetry: "true"
@@ -78,15 +78,15 @@ jobs:
           persist-credentials: false
           token: ${{ steps.octo-sts.outputs.token }}
       - name: Set up Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 24.22.3
+          node-version: 24.24.0
       - name: Run SVGO
         run: |
           npm config set -g minimumReleaseAge 30240
           npx --yes svgo@4 --multipass --recursive .
       - name: Install gitsign
-        uses: chainguard-dev/actions/setup-gitsign@d496b2ab65497cac13d77ccd5038b8aae7e8c43b # v1.8.2
+        uses: chainguard-dev/actions/setup-gitsign@eb10cf748eddaeeef43f501a721d60a34ab90e1a # v1.8.7
       - name: Commit optimized SVGs
         env:
           TOKEN: ${{ steps.octo-sts.outputs.token }}

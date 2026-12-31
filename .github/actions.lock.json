@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated": "2026-11-29T02:07:12.860Z",
+  "generated": "2026-12-31T00:28:47.804Z",
   "actions": {
     "step-security/harden-runner": [
       {
-        "version": "aebdcf6156ab6691adf63218240e476564a1ed4c",
-        "sha": "aebdcf6156ab6691adf63218240e476564a1ed4c",
-        "integrity": "sha256-1d98e5bc8a7d12833929cd16debfd9025e984748431c5dd6df9fe9570c923b93",
+        "version": "2729a7c62761011636927c1fdd6ae297c79cf96c",
+        "sha": "2729a7c62761011636927c1fdd6ae297c79cf96c",
+        "integrity": "sha256-a8185e351bd34dc2eb03b4e89440ae3e417787fac9dd6459a1cb104807705829",
         "dependencies": []
       }
     ],
@@ -42,9 +42,9 @@
     ],
     "jdx/mise-action": [
       {
-        "version": "924e7c586e33d7d4bae9c14e26c5d22e2beb6e78",
-        "sha": "924e7c586e33d7d4bae9c14e26c5d22e2beb6e78",
-        "integrity": "sha256-a46b7ce924a469104b356d1880a0cdb0cd52fd3d631bb8630fb2e3946223c0ae",
+        "version": "c722c743dbd892aaee8cd40b27c07c71f159aa28",
+        "sha": "c722c743dbd892aaee8cd40b27c07c71f159aa28",
+        "integrity": "sha256-7b9067cb283ed29b907da4b7bbc4aafd4f27f3b8a41b63779c3f3727f7b31eb3",
         "dependencies": []
       }
     ],
@@ -64,53 +64,53 @@
     ],
     "calibreapp/image-actions": [
       {
-        "version": "9d037c06280028c110ff61c433ad4dc7d33c3c43",
-        "sha": "9d037c06280028c110ff61c433ad4dc7d33c3c43",
-        "integrity": "sha256-c03a1fb8316eb1bd2f2c4c01caf568ddb829cbb92c77df0fc2ec2b66667522a8",
+        "version": "761ca74da1e23f79c4892b4311e153f2d93780eb",
+        "sha": "761ca74da1e23f79c4892b4311e153f2d93780eb",
+        "integrity": "sha256-e046efdbf3f3b1df16bb1dc5ec1d3e293ca52ce1b4d59a795f1631387a096b8e",
         "dependencies": []
       }
     ],
     "github/codeql-action/upload-sarif": [
       {
-        "version": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-        "sha": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-        "integrity": "sha256-a345b3ba44e889c81d57339e079a00b060d0edc632aa73a5f087aff1ad8e490c",
+        "version": "33d7b85da1a04171e211befe2c739303b9a4c066",
+        "sha": "33d7b85da1a04171e211befe2c739303b9a4c066",
+        "integrity": "sha256-e64743d82547fdf9590b5df72cefdd738e99e84871faf1fdceadd91f0a0f0c51",
         "dependencies": []
       },
       {
-        "version": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
-        "sha": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
-        "integrity": "sha256-5446086f1017afc8a16865476cf79f267f0e69a853467b07b04beaabe6418bba",
+        "version": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
+        "sha": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
+        "integrity": "sha256-e43c897b41e25474938b074ad2ee924a5ec28e524ac62b7c422bf566c38b26b2",
         "dependencies": []
       }
     ],
     "zizmorcore/zizmor-action": [
       {
-        "version": "45d7276c9ca790aabd705e31ca99c6185c3e76dd",
-        "sha": "45d7276c9ca790aabd705e31ca99c6185c3e76dd",
-        "integrity": "sha256-112b144a8f9c2da297be0a16c5b09aecb7e2d6e5b1ee9324028b15cc945c2a01",
+        "version": "1b4550e929643b8b26a62303c6bd64814271a4f1",
+        "sha": "1b4550e929643b8b26a62303c6bd64814271a4f1",
+        "integrity": "sha256-5305cfd7263499224c87848758d31fd2e09d5cc635e64863b3bbb9a4d75caf7f",
         "dependencies": [
           {
-            "ref": "github/codeql-action/upload-sarif@9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-            "sha": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-            "integrity": "sha256-a345b3ba44e889c81d57339e079a00b060d0edc632aa73a5f087aff1ad8e490c"
+            "ref": "github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066",
+            "sha": "33d7b85da1a04171e211befe2c739303b9a4c066",
+            "integrity": "sha256-e64743d82547fdf9590b5df72cefdd738e99e84871faf1fdceadd91f0a0f0c51"
           }
         ]
       }
     ],
     "reviewdog/action-actionlint": [
       {
-        "version": "ae857e78c1b42b3d0a49637181b09d3d56d402b4",
-        "sha": "ae857e78c1b42b3d0a49637181b09d3d56d402b4",
-        "integrity": "sha256-e59025e6790c4eb04c0a2dd64b6b49a2ab5dd8b9ec7731b18ae0de5aaa506177",
+        "version": "d45c560fb3782db3d1dfa463ee1922f9ece3efa5",
+        "sha": "d45c560fb3782db3d1dfa463ee1922f9ece3efa5",
+        "integrity": "sha256-4fa15a5b8f5bfb187ddbbc22a9a223ec5266dd15bbbc87b5072078fc5dbe6f52",
         "dependencies": []
       }
     ],
     "sigstore/cosign-installer": [
       {
-        "version": "756fe2d284c7292c4e9b62c8a28f1e5629c59532",
-        "sha": "756fe2d284c7292c4e9b62c8a28f1e5629c59532",
-        "integrity": "sha256-e2cddf469cd12bcdcd00c7e7962babe9094ccc764655de4c7c07dadb0aae2059",
+        "version": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+        "sha": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+        "integrity": "sha256-4447fd0554eeed3e10c49f73b4abc0e5f01f0355970c52de9800057303cc543d",
         "dependencies": []
       }
     ],
@@ -263,17 +263,17 @@
     ],
     "actions/setup-node": [
       {
-        "version": "949feb2413d6458794dcd2491c4babbbce0c15c1",
-        "sha": "949feb2413d6458794dcd2491c4babbbce0c15c1",
-        "integrity": "sha256-fb9d410de60555a0468c6520684b9f66bddc53f33a2b81c1745cd12a24606aef",
+        "version": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+        "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+        "integrity": "sha256-d76999940ba965ad21c7322d6dd9d65052b620f6979a3157314103f23b0c62c3",
         "dependencies": []
       }
     ],
     "chainguard-dev/actions/setup-gitsign": [
       {
-        "version": "d496b2ab65497cac13d77ccd5038b8aae7e8c43b",
-        "sha": "d496b2ab65497cac13d77ccd5038b8aae7e8c43b",
-        "integrity": "sha256-61ccbbc8ad52cfbbbfc722577d852c9a0e53e2f5172b91ae635c021902fbe53d",
+        "version": "eb10cf748eddaeeef43f501a721d60a34ab90e1a",
+        "sha": "eb10cf748eddaeeef43f501a721d60a34ab90e1a",
+        "integrity": "sha256-e29925469f80efc7e05d7cc2367f94ae065c4e930f401e9040b6c70801d328ef",
         "dependencies": []
       }
     ],
